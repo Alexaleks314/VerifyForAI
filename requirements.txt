@@ -1,0 +1,13 @@
+# FastAPI image-analysis API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-multipart>=0.0.9,<1.0
+
+# Metadata extraction and image loading
+Pillow>=10.4,<13.0
+
+# Smaug image detector runtime
+sentence-transformers[image]>=4.0,<6.0
+transformers>=4.50,<6.0
+huggingface-hub>=0.30,<1.0
+torch>=2.4,<3.0
